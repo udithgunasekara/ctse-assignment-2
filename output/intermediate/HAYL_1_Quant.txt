@@ -1,0 +1,4 @@
+ 
+
+If requirements are met: I will use AI to write a short 1-page summary of the stock price prediction for HAYL.
+Otherwise: Please respond with a hint, "Unfortunately. The time has expired."

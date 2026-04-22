@@ -1,0 +1,34 @@
+2026-04-22 07:01:25,744 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: phi3:mini
+2026-04-22 07:03:04,190 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: phi3:mini
+2026-04-22 07:03:05,542 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 07:03:08,680 - AgentExecutionLogger - ERROR - Error during Crew execution: Error code: 400 - {'error': {'message': 'registry.ollama.ai/library/phi3:mini does not support tools', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-04-22 07:04:21,735 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: phi3:mini
+2026-04-22 07:04:23,122 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 07:04:27,452 - AgentExecutionLogger - ERROR - Error during Crew execution: Error code: 400 - {'error': {'message': 'registry.ollama.ai/library/phi3:mini does not support tools', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-04-22 07:09:41,230 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: llama3.2:1b
+2026-04-22 07:09:42,556 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 07:10:22,706 - AgentExecutionLogger - INFO - CrewAI process completed in 41.48 seconds.
+2026-04-22 07:10:22,707 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_1_Quant.txt
+2026-04-22 07:10:22,709 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_2_Fundamental.txt
+2026-04-22 07:10:22,710 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
+2026-04-22 07:10:22,711 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
+2026-04-22 07:10:22,712 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md
+2026-04-22 07:16:25,927 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: qwen2.5:1.5b
+2026-04-22 07:16:27,280 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 07:16:56,156 - AgentExecutionLogger - INFO - CrewAI process completed in 30.23 seconds.
+2026-04-22 07:16:56,158 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_1_Quant.txt
+2026-04-22 07:16:56,158 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_2_Fundamental.txt
+2026-04-22 07:16:56,160 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
+2026-04-22 07:16:56,160 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
+2026-04-22 07:16:56,161 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md
+2026-04-22 07:43:59,933 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: llama3
+2026-04-22 07:44:01,310 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 07:44:06,306 - AgentExecutionLogger - ERROR - Error during Crew execution: Error code: 400 - {'error': {'message': 'registry.ollama.ai/library/llama3:latest does not support tools', 'type': 'invalid_request_error', 'param': None, 'code': None}}
+2026-04-22 07:56:16,253 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: llama3.1
+2026-04-22 07:56:17,553 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 08:06:24,683 - AgentExecutionLogger - INFO - CrewAI process completed in 608.43 seconds.
+2026-04-22 08:06:24,695 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_1_Quant.txt
+2026-04-22 08:06:24,696 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_2_Fundamental.txt
+2026-04-22 08:06:24,696 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
+2026-04-22 08:06:24,697 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
+2026-04-22 08:06:24,698 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md

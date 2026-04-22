@@ -1,0 +1,1 @@
+{"name": "final_memorandum", "parameters": {"quant": "\n\nQuantitative Summary:\nAs per the analysis by Quant Analyst, HAYL has displayed high volatility over the last year.\nThe stock's 52-week range is between Rs. 18.60 and Rs. 30.45, representing a movement of 63.39%. At present,"}}
