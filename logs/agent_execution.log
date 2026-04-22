@@ -88,3 +88,11 @@
 2026-04-22 21:59:49,761 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_3_Financial.txt
 2026-04-22 21:59:49,763 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_4_Synthesis.txt
 2026-04-22 21:59:49,764 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_COMB.md
+2026-04-22 22:01:53,283 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: COMB using model: llama3.1
+2026-04-22 22:01:54,581 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 22:06:04,065 - AgentExecutionLogger - INFO - CrewAI process completed in 250.78 seconds.
+2026-04-22 22:06:04,066 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_1_Quant.txt
+2026-04-22 22:06:04,067 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_2_Fundamental.txt
+2026-04-22 22:06:04,068 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_3_Financial.txt
+2026-04-22 22:06:04,068 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_4_Synthesis.txt
+2026-04-22 22:06:04,069 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_COMB.md

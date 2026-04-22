@@ -1,1 +1,1 @@
-{"name": "financial_statement_analysis", "parameters": {"earnings_growth": "[21.29%, 21.34%, 21.03%, 19.51%]", "profit_margins": "[16.86B, 12.92B, 15.97B, 14.97B]", "eps_trend": "[7.82 , 10.18 , 9.8, 9.07 ]", "revenue_expansion": "[1.047,1.015, 1.003, 1.101]"}}
+{"name": "financial_statement_cruncher", "parameters": {"ticker": "COMB", "start_date": None, "metrics": ("revenue", "profit_after_tax", "roe"), "fields": ("latest4q"), "format": "json"}}
