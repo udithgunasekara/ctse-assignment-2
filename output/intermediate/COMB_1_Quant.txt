@@ -1,1 +1,1 @@
-{"name": "final_answer", "parameters": {}}
+{"name": "Final Answer", "parameters": {"answer_text": "The price change over the last 14 trading days is 3.22%, which does not show a significant divergence from the latest closing price of 208.50 LKR compared to the VWAP of 208.50 LKR. The cumulative Net Foreign Outflow was 873,593,063.45 LKR, leading to a latest foreign holding of 17.18%. The stock price changed by 160.62% over the entire recorded period, moving from 80.00 LKR to 208.50 LKR."}}
