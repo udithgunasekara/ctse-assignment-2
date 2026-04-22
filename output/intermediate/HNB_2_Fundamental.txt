@@ -1,0 +1,1 @@
+{"name": "analyze_tool_result", "parameters": {"result": "The corporate sentiment analysis does not meet the requirements for the chosen function."}}

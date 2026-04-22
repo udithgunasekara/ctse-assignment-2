@@ -32,3 +32,51 @@
 2026-04-22 08:06:24,696 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
 2026-04-22 08:06:24,697 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
 2026-04-22 08:06:24,698 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md
+2026-04-22 20:32:27,672 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: llama3.1
+2026-04-22 20:32:28,343 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 20:36:44,025 - AgentExecutionLogger - INFO - CrewAI process completed in 256.35 seconds.
+2026-04-22 20:36:44,027 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_1_Quant.txt
+2026-04-22 20:36:44,035 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_2_Fundamental.txt
+2026-04-22 20:36:44,036 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
+2026-04-22 20:36:44,037 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
+2026-04-22 20:36:44,038 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md
+2026-04-22 21:01:27,083 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: DIAL using model: llama3.1
+2026-04-22 21:01:28,306 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 21:10:09,686 - AgentExecutionLogger - INFO - CrewAI process completed in 522.60 seconds.
+2026-04-22 21:10:09,687 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\DIAL_1_Quant.txt
+2026-04-22 21:10:09,699 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\DIAL_2_Fundamental.txt
+2026-04-22 21:10:09,700 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\DIAL_3_Financial.txt
+2026-04-22 21:10:09,700 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\DIAL_4_Synthesis.txt
+2026-04-22 21:10:09,701 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_DIAL.md
+2026-04-22 21:12:21,540 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HNB using model: llama3.1
+2026-04-22 21:12:22,787 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 21:15:56,855 - AgentExecutionLogger - INFO - CrewAI process completed in 215.31 seconds.
+2026-04-22 21:15:56,856 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HNB_1_Quant.txt
+2026-04-22 21:15:56,857 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HNB_2_Fundamental.txt
+2026-04-22 21:15:56,858 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HNB_3_Financial.txt
+2026-04-22 21:15:56,881 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HNB_4_Synthesis.txt
+2026-04-22 21:15:56,882 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HNB.md
+2026-04-22 21:18:03,276 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: COMB using model: llama3.1
+2026-04-22 21:18:04,581 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 21:22:02,847 - AgentExecutionLogger - INFO - CrewAI process completed in 239.57 seconds.
+2026-04-22 21:22:02,848 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_1_Quant.txt
+2026-04-22 21:22:02,849 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_2_Fundamental.txt
+2026-04-22 21:22:02,857 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_3_Financial.txt
+2026-04-22 21:22:02,858 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\COMB_4_Synthesis.txt
+2026-04-22 21:22:02,859 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_COMB.md
+2026-04-22 21:23:57,490 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HHL using model: llama3.1
+2026-04-22 21:23:58,703 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 21:29:07,806 - AgentExecutionLogger - INFO - CrewAI process completed in 310.32 seconds.
+2026-04-22 21:29:07,814 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HHL_1_Quant.txt
+2026-04-22 21:29:07,815 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HHL_2_Fundamental.txt
+2026-04-22 21:29:07,816 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HHL_3_Financial.txt
+2026-04-22 21:29:07,816 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HHL_4_Synthesis.txt
+2026-04-22 21:29:07,817 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HHL.md
+2026-04-22 21:30:33,657 - AgentExecutionLogger - INFO - Starting pipeline execution for ticker: HAYL using model: llama3.1
+2026-04-22 21:30:34,303 - AgentExecutionLogger - INFO - Kicking off CrewAI process...
+2026-04-22 21:37:31,231 - AgentExecutionLogger - INFO - CrewAI process completed in 417.57 seconds.
+2026-04-22 21:37:31,232 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_1_Quant.txt
+2026-04-22 21:37:31,233 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_2_Fundamental.txt
+2026-04-22 21:37:31,234 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_3_Financial.txt
+2026-04-22 21:37:31,242 - AgentExecutionLogger - INFO - Saved Intermediate Output: output\intermediate\HAYL_4_Synthesis.txt
+2026-04-22 21:37:31,243 - AgentExecutionLogger - INFO - Final output generated and saved to output\Final_Investment_Memo_HAYL.md

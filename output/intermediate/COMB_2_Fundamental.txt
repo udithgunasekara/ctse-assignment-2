@@ -1,0 +1,1 @@
+{"name": "tool_result_calculator", "parameters": {"tickerscore": 0, "final_answer": "N/A"}}

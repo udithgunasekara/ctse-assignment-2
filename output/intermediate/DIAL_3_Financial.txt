@@ -1,0 +1,1 @@
+{"name": "Final Answer", "parameters": {"metric_1": "Revenue is increasing over the last 4 quarters.", "metric_2": "Profit After Tax is also on an upward trend.", "metric_3": "ROE has not been calculated for previous quarters but current quarter ROE is greater than 0."}}

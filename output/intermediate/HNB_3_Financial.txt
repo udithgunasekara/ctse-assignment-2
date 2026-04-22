@@ -1,0 +1,1 @@
+{"name": "analyze_tool_result", "parameters": {"result_code": 4, "exception_message": "Data does not meet requirements for the analysis."}}
