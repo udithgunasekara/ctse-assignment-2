@@ -1,83 +1,17 @@
-Here is the required JSON function call to fetch sector risks for COMB and a final investment memo draft:
+# Executive Summary
+Our analysis suggests a cautiously optimistic view of COMB, with robust price action and revenue growth indicating potential for sustained momentum. However, contradictions between sub-analyses come from foreign investors' net selling and concern over EPS and ROE decline, tempering this optimism. Overall investment stance is cautious due to the need to monitor external shocks, maintain disciplined risk management, and preserve capital strength.
 
-```python
-{"name": "macro_risk_analyzer",
-"parameters":
-{
-    "analysis_type": "sector_risk_profile",
-    "market_code": "LKA",
-    "ticker": "COMB"
-}
-}
+## Macroeconomic & Sector Context
+Current macroeconomic risks for COMB's sector include inflation moderation, easing monetary policy, and sovereign debt restructuring progress. However, these positives are tempered by ongoing general risks such as Sri Lanka's IMF program targets not being met consistently to ensure continued external financing and avoid rapid currency depreciation.
 
-----------
+## Financial Health & Earnings
+Revenue growth has been steady at approximately 10% over the four quarters shown in the financial data. Profit After Tax fluctuated across the four quarters, with a decline from 14.97B to 12.92B LKR over the last quarter of 2025. Earnings per share (EPS) and Return on Equity (ROE) are concerning due to their significant decline over the period, potentially indicating strain on financial resources for future sustainability.
 
-**Executive Summary**
-Based on the comprehensive analysis from our Quant, Fundamental, and Financial teams, we provide a detailed investment memo for COMB.
+## Quantitative/Flow Analysis
+Foreign investors have been net sellers with a cumulative outflow of LKR 873M, which might create a bearish divergence with COMB's price trend if it continues. The relationship between price action and foreign flows needs continuous monitoring to accurately gauge market implications. However, the latest foreign holding is merely 17.18%, implying that selling pressure may be diminishing.
 
-**Macroeconomic & Sector Context**
-The Macro Risk Analyzer tool indicates [insert macro risks here] as sector tailwinds/headwinds in the Sri Lankan market. These risks are contextualized for COMB's sector, impacting its growth prospects.
+## Fundamental Corporate Outlook
+Management is cautiously optimistic about the economic environment and the company's trajectory, citing inflation moderation, monetary easing, business confidence recovery, and export support as positives. However, they emphasize potential risks such as sustaining growth in a volatile global environment with external shocks possible, maintaining disciplined risk management, preserving capital strength and liquidity leadership.
 
-----------
-
-{"name": "quantitative_flow_analyzer",
-"parameters":
-{
-    "ticker": "COMB",
-    "metrics": ("price_to_book", "return_on_equity")
-}
-}
-
-----------
-
-**Financial Health & Earnings**
-The Financial Statement Analyst has provided the following key metrics for COMB:
-
-| Metric | Value |
-| --- | --- |
-| Revenue (latest 4Q) | $[insert revenue] |
-| Profit After Tax (latest 4Q) | $[insert profit_after_tax] |
-| Return on Equity (latest 4Q) | [insert roe]% |
-
-----------
-
-{"name": "corporate_sentiment_analyzer",
-"parameters":
-{
-    "ticker": "COMB",
-    "sentiment_type": "bullishness"
-}
-}
-
-----------
-
-**Quantitative/Flow Analysis**
-The Quant Analyst has provided the following insights for COMB:
-
-| Metric | Value |
-| --- | --- |
-| Price-to-Book Ratio | [insert price_to_book] |
-| Return on Equity | [insert return_on_equity]% |
-
-----------
-
-{"name": "fundamental_company_profile",
-"parameters":
-{
-    "ticker": "COMB"
-}
-}
-
-----------
-
-**Fundamental Corporate Outlook**
-The Fundamental Analyst has provided the following insights for COMB:
-
-* Industry position: [insert industry_position]
-* Competitive advantage: [insert competitive_advantage]
-
-----------
-
-**Conclusion**
-Considering the Macro Risk profile, Financial Health & Earnings, Quantitative/Flow Analysis, and Fundamental Corporate Outlook, we believe that COMB offers a compelling investment opportunity. The sector tailwinds/headwinds contextualized by the Macro Risk Analyzer tool provide a favorable backdrop for growth.
-```
+## Conclusion
+Based on our analysis, we recommend a cautious investment stance for COMB due to the potential contradictions between its strong price action and concern over EPS/ROE decline amidst ongoing macroeconomic risks. While revenue growth is encouraging, careful monitoring is required due to sustained foreign selling pressure and a need to address underlying financial health issues. We do not advise buying the stock at this time but suggest monitoring for changes in foreign investor sentiment and fundamental corporate developments before considering purchasing opportunities.
