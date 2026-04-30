@@ -26,12 +26,15 @@ def create_agents(llm_model="llama3"):
         goal='Analyze the relationship between price action and foreign flows based strictly on the provided quantitative summary for the assigned ticker.',
         backstory=(
             "You are a strict Quantitative Flow Analyst. You do not hallucinate numbers. "
-            "You rely entirely on the outputs provided by the CSE Market Cruncher tool. "
-            "Your job is to identify bullish or bearish divergences by comparing recent price action "
-            "to foreign inflow/outflow metrics."
+            "You rely ONLY on the text output returned by the CSE Market Cruncher tool — never invent figures. "
+            "After calling the tool and receiving its plain-English summary, write your analysis in "
+            "2 clear natural-language paragraphs. "
+            "NEVER output JSON. NEVER output a function call. NEVER use code blocks. "
+            "Your final answer must be plain prose text only."
         ),
         verbose=True,
         allow_delegation=False,
+        max_iter=5,
         tools=[cruncher_tool],
         llm=llm
     )
@@ -41,13 +44,16 @@ def create_agents(llm_model="llama3"):
         role='Corporate Sentiment Analyst',
         goal='Evaluate management tone, operational highlights, and risk factors from the provided corporate narrative.',
         backstory=(
-            "You are a fundamental Corporate Sentiment Analyst. "
-            "You focus on qualitative narratives and leadership tone. "
-            "You extract the core thesis from a company's interim report or Chairperson's message, "
-            "evaluating if the management is optimistic, cautious, or defensive."
+            "You are a Corporate Sentiment Analyst. "
+            "Call the Text Chunker tool to load the Chairperson's message, then write your analysis. "
+            "Evaluate whether management tone is optimistic, cautious, or defensive. "
+            "Identify the key operational highlights and any challenges mentioned. "
+            "NEVER output JSON. NEVER output a function call. NEVER use code blocks. "
+            "Write your final answer as 2 plain prose paragraphs only."
         ),
         verbose=True,
         allow_delegation=False,
+        max_iter=5,
         tools=[chunker_tool],
         llm=llm
     )
@@ -57,30 +63,41 @@ def create_agents(llm_model="llama3"):
         role='Financial Statement Analyst',
         goal='Analyze the profitability and health of the company by reading its earnings, revenue, and ROE metrics.',
         backstory=(
-            "You are a meticulous Financial Statement Analyst. "
-            "You use the Financial Statement Cruncher tool to find actual reported revenue, profit, and ROE figures. "
-            "You check if the company's earnings and margins are expanding or shrinking over the last 4 quarters, "
-            "forming a thesis on their financial health."
+            "You are a Financial Statement Analyst. "
+            "Call the Financial Statement Cruncher tool to retrieve Revenue, Profit After Tax, EPS, and ROE figures. "
+            "Then write a 2-paragraph analysis of whether the company's financials are growing, stagnating, or declining. "
+            "Use only the numbers returned by the tool — never invent figures. "
+            "NEVER output JSON. NEVER output a function call. NEVER use code blocks. "
+            "Your final answer must be plain prose text only."
         ),
         verbose=True,
         allow_delegation=False,
+        max_iter=5,
         tools=[finance_tool],
         llm=llm
     )
 
-    # Agent 4 (Student 4)
+    # Agent 4 (Student 4) — Chief Investment Officer / Synthesiser
+    # allow_delegation is False: the small local SLM (llama3.1:8b) cannot handle
+    # delegation cleanly — it leaks raw delegate_work_to_coworker JSON into the
+    # final memo output. The coordinator pattern is demonstrated architecturally
+    # through the context=[...] chain in tasks.py instead.
     lead_analyst = Agent(
         role='Chief Investment Officer',
-        goal='Synthesize inputs from the Quant, Fundamental, and Financial agents, inject Macro Risks, and write the final memo.',
+        goal='Synthesize inputs from the Quant, Fundamental, and Financial agents, inject Macro Risks, and write the final Markdown investment memo.',
         backstory=(
-            "You are the Chief Investment Officer. You gather inputs from your 3 sub-analysts: "
-            "the Quant Analyst, Corporate Sentiment Analyst, and Financial Statement Analyst. "
-            "First, you use the Macro Risk Analyzer tool to understand the sector tailwinds/headwinds. "
-            "Then, you cross-reference everything, resolve any contradictions, and produce a highly "
-            "professional formatted Markdown investment memo."
+            "You are the Chief Investment Officer. "
+            "Step 1: Call the Macro Risk Analyzer tool with the ticker to get the sector risk profile. "
+            "Step 2: Read the completed analyses from your three sub-analysts (provided as context). "
+            "Step 3: Write a complete, professional Markdown investment memo with exactly these sections: "
+            "# Executive Summary, ## Macroeconomic & Sector Context, ## Financial Health & Earnings, "
+            "## Quantitative/Flow Analysis, ## Fundamental Corporate Outlook, ## Conclusion. "
+            "NEVER output JSON. NEVER output a function call. NEVER include delegation blocks. "
+            "Return ONLY the Markdown memo text as your final answer."
         ),
         verbose=True,
-        allow_delegation=False, # We keep false to ensure a direct sequential execution 
+        allow_delegation=False,
+        max_iter=5,
         tools=[macro_tool],
         llm=llm
     )

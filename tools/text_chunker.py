@@ -16,6 +16,29 @@ class TextChunker(BaseTool):
     args_schema: Type[BaseModel] = TextChunkerInput
 
     def _run(self, ticker: str) -> str:
+        """
+        Read and return the qualitative corporate narrative text for the given stock ticker.
+
+        Loads the pre-extracted Chairperson's Message or interim report narrative from
+        the 'Reports/' directory. These files are manually curated high-signal text
+        chunks, expected to be small enough to fit within a local SLM context window.
+
+        To guard against context window overflow, the content is hard-truncated at
+        15,000 characters. A truncation notice is appended when this limit is hit.
+
+        File naming convention:
+            Reports/{ticker}_msg.txt  (e.g., 'Reports/COMB_msg.txt')
+
+        Args:
+            ticker (str): The CSE stock ticker symbol (e.g., 'COMB', 'HAYL').
+                          Must correspond to a .txt file at 'Reports/{ticker}_msg.txt'.
+
+        Returns:
+            str: The full qualitative narrative content (up to 15,000 characters),
+                 prefixed with 'Qualitative narrative for {ticker}:\n', or an error
+                 message string prefixed with 'Error:' if the file is missing or
+                 cannot be read.
+        """
         # The user mentioned qualitative files are like 'Reports/{TICKER}_msg.txt'
         filepath = os.path.join("Reports", f"{ticker}_msg.txt")
         if not os.path.exists(filepath):

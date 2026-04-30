@@ -18,7 +18,22 @@ class CSEMarketCruncher(BaseTool):
     )
     args_schema: Type[BaseModel] = CSEMarketCruncherInput
 
-    def _clean_numeric(self, val):
+    def _clean_numeric(self, val: object) -> float:
+        """
+        Sanitize a raw cell value from a CSV into a clean float.
+
+        Handles common data-quality issues encountered in CSE market data exports,
+        including NaN values, dash placeholders ('-'), comma-formatted numbers,
+        and non-parseable strings.
+
+        Args:
+            val (object): The raw value read from a pandas DataFrame cell.
+                          Can be float, int, str, or NaN.
+
+        Returns:
+            float: The cleaned numeric value, or 0.0 if the value is
+                   missing, a placeholder, or cannot be parsed.
+        """
         if pd.isna(val):
             return 0.0
         val_str = str(val).strip().replace(',', '')
@@ -30,6 +45,29 @@ class CSEMarketCruncher(BaseTool):
             return 0.0
 
     def _run(self, ticker: str) -> str:
+        """
+        Execute the CSE Market Cruncher analysis for the given stock ticker.
+
+        Reads the corresponding historical CSV file from the 'Historical/' directory,
+        computes deterministic quantitative metrics, and returns a formatted summary
+        string for the LLM agent to reason over. No LLM inference is performed here;
+        all outputs are mathematically derived from raw data.
+
+        Metrics computed:
+            - Full-period percentage price change (start → latest close).
+            - 14-trading-day rolling percentage price change.
+            - Latest closing price vs. Volume-Weighted Average Price (VWAP).
+            - Average daily traded volume across the full recorded period.
+            - Cumulative net foreign buying/selling flow (LKR) and latest foreign holding %.
+
+        Args:
+            ticker (str): The CSE stock ticker symbol (e.g., 'COMB', 'HAYL').
+                          Must correspond to a CSV file at 'Historical/{ticker}.csv'.
+
+        Returns:
+            str: A multi-line quantitative summary string, or an error message string
+                 prefixed with 'Error:' if the file is missing or data is malformed.
+        """
         # Load the CSV
         filepath = os.path.join("Historical", f"{ticker}.csv")
         if not os.path.exists(filepath):

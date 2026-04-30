@@ -17,6 +17,31 @@ class FinancialCruncher(BaseTool):
     args_schema: Type[BaseModel] = FinancialCruncherInput
 
     def _run(self, ticker: str) -> str:
+        """
+        Extract and summarize key financial statement metrics for the given stock ticker.
+
+        Reads the corresponding CSV file from the 'Financials/' directory. The CSV is
+        expected to follow a 'Metric' row-label format where the first column is the
+        metric name and subsequent columns represent quarterly periods.
+
+        Metrics extracted (if present in the CSV):
+            - Revenue: Total revenue reported per quarter.
+            - Profit After Tax (PAT): Net profit after taxation per quarter.
+            - EPS (Basic): Earnings per share (basic) per quarter.
+            - ROE: Return on equity per quarter.
+
+        The tool always reports the most recent 4 quarters available in the dataset,
+        enabling trajectory analysis (growth, stagnation, or decline).
+
+        Args:
+            ticker (str): The CSE stock ticker symbol (e.g., 'COMB', 'HAYL').
+                          Must correspond to a CSV file at 'Financials/{ticker}.csv'.
+
+        Returns:
+            str: A multi-line formatted string of the extracted financial metrics
+                 across the last 4 quarters, or an error message string prefixed
+                 with 'Error:' if the file is missing or the metrics cannot be parsed.
+        """
         filepath = os.path.join("Financials", f"{ticker}.csv")
         if not os.path.exists(filepath):
             return f"Error: The financial data file for {ticker} does not exist at {filepath}."

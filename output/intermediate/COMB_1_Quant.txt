@@ -1,4 +1,3 @@
- No further action will be taken so no additional information is provided in this interaction session.
+COMB's price trend has been robust over the recorded period, with a significant increase of 160.62% from 80.00 LKR to 208.50 LKR. This substantial appreciation is likely to continue if the current momentum persists. Moreover, the latest closing price of 208.50 LKR equals its VWAP, suggesting that the price movement has been largely driven by buyers. This equilibrium between the closing price and VWAP indicates a stable trend, potentially leading to sustained momentum.
 
-The Final Answer is: 
-COMB
+Foreign investors have been net sellers with a cumulative outflow of LKR 873M, which might create a bearish divergence with COMB's price trend if it continues. The latest foreign holding is merely 17.18%, implying that selling pressure may be diminishing. However, the scale of the net outflows would normally suggest caution for potential buyers. Nonetheless, the relationship between price action and foreign flows needs continuous monitoring to accurately gauge market implications.

@@ -15,6 +15,33 @@ class MacroRiskAnalyzer(BaseTool):
     args_schema: Type[BaseModel] = MacroRiskAnalyzerInput
 
     def _run(self, ticker: str) -> str:
+        """
+        Retrieve the macroeconomic and sector-level risk profile for a given stock ticker.
+
+        Maps the ticker to one of four predefined Sri Lankan market sectors
+        (BANKING, MANUFACTURING, TELCO, DIVERSIFIED) using a static lookup table.
+        Returns a human-readable risk narrative contextualized to that sector, along
+        with a general Sri Lanka IMF-program risk reminder.
+
+        Sector Mapping:
+            - BANKING:       COMB, HNB, SAMP, NDB
+            - MANUFACTURING: HAYL, DPL, TJL
+            - TELCO:         DIAL, SLTL
+            - DIVERSIFIED:   JKH, HHL, SPEN (and all unrecognized tickers as fallback)
+
+        Note:
+            This tool uses a locally simulated macro database to ensure the system
+            runs fully offline without any external API calls, satisfying the
+            zero-cost constraint of the assignment.
+
+        Args:
+            ticker (str): The CSE stock ticker symbol (e.g., 'COMB', 'HAYL').
+                          Case-insensitive; will be uppercased internally.
+
+        Returns:
+            str: A formatted string containing the sector name, macroeconomic risk
+                 narrative, and a general Sri Lanka sovereign risk statement.
+        """
         # A static dictionary simulating a lookup database 
         # In a real environment, this might call an API. We simulate it here locally.
         macro_database = {
